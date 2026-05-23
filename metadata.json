@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel - Personal Safety & OSINT Dashboard",
+  "description": "A comprehensive digital safety tool for managing online footprint, logging harassment incidents, drafting authorities reports, and performing public record searches (OSINT) to verify identities and prevent fraud.",
+  "requestFramePermissions": []
+}
